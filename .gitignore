@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+
+# Data: regenerated deterministically with `python -m src.data`
+data/raw/*
+!data/raw/.gitkeep
+
+# Model artifacts: rebuilt with `python -m src.train`
+models/*
+!models/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
