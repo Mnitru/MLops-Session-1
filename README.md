@@ -16,7 +16,7 @@ customer-churn-mlops/
 │   ├── features.py           # preprocessing (imputation, scaling, one-hot)
 │   ├── train.py              # split, fit, save the full pipeline (joblib)
 │   └── evaluate.py           # accuracy, precision, recall, F1, ROC-AUC
-├── models/                   # churn_pipeline.joblib + metrics.json (not committed)
+├── models/                   # churn_pipeline.joblib (committed) + metrics.json
 ├── tests/                    # pytest unit tests
 ├── REPORT.md                 # one-page report: metrics + answers
 ├── requirements.txt
@@ -90,4 +90,6 @@ jupyter notebook notebooks/session1_lab.ipynb
 - Stratified 80/20 train/test split, done **before** fitting any preprocessing.
 - All preprocessing lives inside one scikit-learn `Pipeline`, fitted on the training split only.
 - Library versions are pinned in `requirements.txt`.
-- Data and model artifacts are not committed: they are rebuilt by the two commands above.
+- The data is not committed: it is rebuilt by the two commands above. The fitted pipeline
+  `models/churn_pipeline.joblib` is committed (the lab asks for it); retraining gives the same
+  file byte for byte.
